@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/include_nav_bar"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Modifier mes informations"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="25dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Prénom"
+                android:textColor="#555555"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp" />
+            <EditText
+                android:id="@+id/et_profil_prenom"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Prénom"
+                android:inputType="textPersonName"
+                android:background="@android:drawable/edit_text"
+                android:paddingLeft="10dp"
+                android:layout_marginBottom="15dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nom"
+                android:textColor="#555555"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp" />
+            <EditText
+                android:id="@+id/et_profil_nom"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Nom"
+                android:inputType="textPersonName"
+                android:background="@android:drawable/edit_text"
+                android:paddingLeft="10dp"
+                android:layout_marginBottom="15dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Adresse Email"
+                android:textColor="#555555"
+                android:textStyle="bold"
+                android:layout_marginBottom="5dp" />
+            <EditText
+                android:id="@+id/et_profil_email"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Email"
+                android:inputType="textEmailAddress"
+                android:background="@android:drawable/edit_text"
+                android:paddingLeft="10dp"
+                android:layout_marginBottom="25dp" />
+
+            <Button
+                android:id="@+id/btn_profil_modifier"
+                android:layout_width="wrap_content"
+                android:layout_height="50dp"
+                android:text="Enregistrer les changements"
+                android:backgroundTint="#5E2799"
+                android:textColor="@android:color/white"
+                android:paddingHorizontal="20dp"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/btn_profil_logout"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="Se déconnecter"
+                android:backgroundTint="#666666"
+                android:textColor="@android:color/white"
+                android:paddingHorizontal="15dp"
+                android:layout_marginBottom="40dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@android:drawable/toast_frame"
+                android:backgroundTint="#FDF2F2"
+                android:padding="15dp">
+
+                <Button
+                    android:id="@+id/btn_profil_supprimer"
+                    android:layout_width="match_parent"
+                    android:layout_height="45dp"
+                    android:text="Supprimer mon compte"
+                    android:backgroundTint="#E53935"
+                    android:textColor="@android:color/white"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="La suppression de votre compte effacera définitivement toutes vos données ainsi que vos historiques."
+                    android:textColor="#C92A2A"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        android:id="@+id/include_nav_bar"
+        layout="@layout/nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>
